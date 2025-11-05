@@ -1,0 +1,22 @@
+.search-bar { text-align:center; margin: 1rem 0; }
+.search-bar input { width:60%; padding:8px 12px; border-radius:25px; border:1px solid #ddd; }
+
+.gallery-grid {
+  display:grid;
+  gap:1rem;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  padding:1rem;
+}
+
+.card {
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 6px 16px rgba(0,0,0,0.06);
+  transition: transform .18s;
+}
+.card:hover { transform: translateY(-6px); }
+
+.img-wrap img { width:100%; height:180px; object-fit:cover; display:block; }
+.card-info { padding:0.8rem; }
+.meta { color:#666; font-size:0.9rem; margin-top:4px; }

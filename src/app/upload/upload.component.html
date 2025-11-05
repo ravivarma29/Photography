@@ -1,0 +1,32 @@
+<form [formGroup]="form" (ngSubmit)="submit()" class="upload-form">
+  <label>
+    Title
+    <input formControlName="title" placeholder="Enter title" />
+  </label>
+  <div class="error" *ngIf="form.get('title')?.touched && form.get('title')?.invalid">
+    Title is required (max 150).
+  </div>
+
+  <label>
+    Photographer
+    <input formControlName="photographer" placeholder="Photographer name" />
+  </label>
+  <div class="error" *ngIf="form.get('photographer')?.touched && form.get('photographer')?.invalid">
+    Photographer is required (max 100).
+  </div>
+
+  <label>
+    Image
+    <input type="file" (change)="onFileSelected($event)" />
+  </label>
+  <div class="error" *ngIf="form.get('image')?.touched && form.get('image')?.invalid">
+    Please select an image file.
+  </div>
+
+  <div class="preview" *ngIf="previewUrl">
+    <img [src]="previewUrl" alt="preview" />
+  </div>
+
+  <button type="submit" [disabled]="uploading">Upload</button>
+  <div class="error" *ngIf="error">{{ error }}</div>
+</form>

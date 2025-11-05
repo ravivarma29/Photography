@@ -1,0 +1,22 @@
+.upload-form {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  max-width:520px;
+  margin:20px auto;
+}
+.upload-form input[type="text"], .upload-form input[type="file"] {
+  padding:8px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+button {
+  padding:10px 14px;
+  border:none;
+  border-radius:6px;
+  background:#1976d2;
+  color:white;
+  cursor:pointer;
+}
+.error { color:#b00020; font-size:0.9rem; }
+.preview img { width:100%; border-radius:8px; margin-top:8px; }

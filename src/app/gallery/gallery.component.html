@@ -1,0 +1,16 @@
+<div class="search-bar">
+  <input placeholder="Search photos..." [(ngModel)]="search" />
+</div>
+
+<div class="gallery-grid">
+  <div class="card" *ngFor="let p of filtered">
+    <div class="img-wrap">
+      <img [src]="'https://localhost:5001' + p.imagePath" [alt]="p.title" />
+    </div>
+    <div class="card-info">
+      <h3>{{ p.title }}</h3>
+      <p>by {{ p.photographer }}</p>
+      <div class="meta">❤️ {{ p.likes }} · 👁️ {{ p.views }}</div>
+    </div>
+  </div>
+</div>
